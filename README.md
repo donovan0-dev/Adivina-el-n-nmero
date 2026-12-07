@@ -14,3 +14,7 @@ _ Herramientas utilizadas
 - RAPTOR 2019
 - Python
 - Visual Studio Code
+- Google Vids
+  
+_VIDEOS
+- En videos.md :D
