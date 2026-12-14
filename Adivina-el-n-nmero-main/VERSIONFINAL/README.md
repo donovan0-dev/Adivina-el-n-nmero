@@ -20,7 +20,7 @@ Al iniciar, el programa solicita al usuario un límite superior para establecer 
 
 Con cada respuesta, el programa ajusta los límites del rango y realiza un nuevo intento. Una vez encontrado el número, muestra el resultado y la cantidad de intentos utilizados. También permite iniciar una nueva partida.
 
-## Desarrollo y conceptos aplicados
+# Desarrollo y conceptos aplicados
 
 Para construir el programa se emplearon los siguientes conceptos:
 
